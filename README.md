@@ -8,7 +8,19 @@
   </div><div>
   <p></p>
 <p align="center" >
-I'm Faizan Cheema, Full Stack Web Developer, MERN Stack & WordPress Expert. I’m a passionate and results-driven Full Stack Web Developer with a focus on creating responsive, high-performance, and user-friendly web applications and websites. As a Web Team Lead at WSM Solutions, I specialise in leading projects from concept to deployment, ensuring scalable and innovative solutions using the MERN stack (MongoDB, Express.js, React.js, Node.js) and WordPress. My expertise includes: Frontend Development: React.js, Next.js, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Bootstrap Backend Development: Node.js, Express.js, RESTful APIs, API Integration CMS & Headless CMS: WordPress theme & plugin development, customisation, Headless WordPress with React.js & Next.js Database Management: MongoDB I excel at bridging the gap between design and functionality, crafting seamless digital experiences that drive user engagement and business growth. I'm actively seeking opportunities to collaborate on projects that demand a strong blend of technical expertise, creative problem-solving, and SEO-friendly development.
+I’m Faizan Cheema, a Full Stack Web Developer with 3+ years of experience specializing in MERN Stack development (MongoDB, Express.js, React.js, Node.js). I build scalable, high-performance, and user-friendly web applications and websites with a strong focus on clean code, performance, and maintainability.
+
+
+</p>
+<p align="center" >
+I work with React.js, Next.js, Node.js, Express.js, MongoDB, and WordPress, focusing on clean frontend interfaces, reliable backend logic, and scalable architecture. From custom dashboards and APIs to business websites and headless CMS solutions, I build products that are efficient and easy to maintain.
+
+
+</p>
+<p align="center" >
+My goal is simple: deliver clean, functional, and scalable solutions that perform. Whether it’s a MERN Stack application, a WordPress website, or a full-scale web project, I turn ideas into digital products that work and support business growth.
+
+
 </p>
   <p></p>
 </div>
