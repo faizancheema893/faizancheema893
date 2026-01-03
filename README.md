@@ -43,7 +43,7 @@ My goal is simple: deliver clean, functional, and scalable solutions that perfor
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://dev.to/faizancheema893" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="faizancheema893" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/faizancheemadev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="faizancheemadev" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/faizan-cheema893" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="faizancheema893" height="30" width="40" /></a>
 <a href="https://fb.com/faizancheema893" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="faizancheema893" height="30" width="40" /></a>
 <a href="https://instagram.com/faizancheema893" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="faizancheema893" height="30" width="40" /></a>
 <a href="https://medium.com/@faizancheema893" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@faizancheema893" height="30" width="40" /></a>
