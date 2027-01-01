@@ -5,7 +5,7 @@
   <img src="https://raw.githubusercontent.com/AlaeddineMessadi/AlaeddineMessadi/main/web-developer-chilling.gif" alt="Faizan Cheema - Full-Stack Developer and MERN Stack Developer" />
 </div>
 <div align="center">
-  <img src="assets/faizan-working.svg" alt="Faizan Cheema Full-Stack Developer working on laptop - MERN Stack, Next.js, WordPress and Shopify Developer" width="360" />
+  <img src="assets/faizan-working.svg" alt="Faizan Cheema Full-Stack Developer working on laptop - MERN Stack, Next.js, WordPress and Shopify Developer" width="100%" />
 </div>
 
 <p align="center">
