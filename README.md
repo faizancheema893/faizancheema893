@@ -174,17 +174,6 @@ I regularly write about web development on [LinkedIn](https://www.linkedin.com/i
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=faizancheema893&show_icons=true&locale=en&hide_border=true" alt="Faizan Cheema GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=faizancheema893&show_icons=true&locale=en&layout=compact&hide_border=true" alt="Faizan Cheema top programming languages" />
-
-</div>
-
----
-
 <div align="center">
 
 **Faizan Cheema** — Full-Stack Developer | MERN Stack Developer | React, Next.js & TypeScript | WordPress & Shopify Developer | Headless CMS
